@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*$py.class
+
+# Virtual environment
+.venv
+.env
+/venv
+/env
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Databases
+db.sqlite3
+*.sqlite3
+/media/ # Often used for user-uploaded files, which shouldn't be in git
+
+# Static files
+# Adjust this based on your project's static file handling
+/static/
+
+# Django-specific logs and templates
+*.log
+*.pot
+local_settings.py # For local configuration not shared with others
+
+# IDE-specific files (optional, can be added to a global gitignore)
+.idea/ # PyCharm
+.vscode/ # VS Code
+.DS_Store # macOS
+Thumbs.db # Windows
